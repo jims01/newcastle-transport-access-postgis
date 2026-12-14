@@ -4,7 +4,7 @@ Which Newcastle upon Tyne wards have the fewest bus stops per 1,000 residents, a
 
 This project uses spatial SQL (PostgreSQL with PostGIS) to measure bus and Metro access for the 26 wards of Newcastle upon Tyne, then maps the results in QGIS. All spatial analysis is done in SQL: building points from coordinates, assigning stops to wards with `ST_Within`, and finding each ward's nearest Metro station with a nearest-neighbour search.
 
-![Transport accessibility maps](image/transport_maps.png)
+![Transport accessibility maps](images/transport_maps.png)
 
 ## Key findings
 
