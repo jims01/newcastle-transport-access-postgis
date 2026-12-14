@@ -88,9 +88,6 @@ sql/
   02_bus_stops_per_ward.sql
   03_nearest_metro.sql
   04_vw_ward_access.sql
-python/
-  load_wards.ipynb
-  clean_stops.ipynb
 data/
   ward_access.csv
 images/
